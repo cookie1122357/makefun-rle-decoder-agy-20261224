@@ -1,3 +1,4 @@
+# Fast Run-Length Decoder in Python 3.13
 import os
 
 def main():
@@ -18,4 +19,5 @@ def main():
     with open(os.path.join(out_dir, out_name), "wb") as f:
         f.write(out)
 
+# Entry point
 main()
